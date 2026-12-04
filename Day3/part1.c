@@ -178,6 +178,8 @@ int main(int argc, char ** argv){
     RESULTS 
     -----------------------------------------------------------------------------------------------------------------------*/
 
+    // free data ??
+
     printf("\nNumber of squares : %d", number_of_square);
 
     fclose(file_ptr);
